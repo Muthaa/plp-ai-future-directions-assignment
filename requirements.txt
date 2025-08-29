@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+notebook
+nbformat
+tensorflow>=2.12
+qiskit
